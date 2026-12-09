@@ -2,7 +2,6 @@
 import { computed } from 'vue'
 import { getOpeningConfig } from '../composables/useOpening'
 import logoLaba from '../assets/logo-laba.svg'
-import logoJobOrienta from '../assets/btl/logo-joborienta.png'
 
 const opening = computed(() => getOpeningConfig())
 </script>
