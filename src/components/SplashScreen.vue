@@ -41,11 +41,6 @@ const rotations = [-17, 6, 12]
           alt="LABA - Libera Accademia di Belle Arti"
           class="w-[clamp(240px,26vw,360px)] h-auto"
         />
-        <img
-          src="../assets/btl/logo-joborienta.png"
-          alt="JOB&amp;Orienta - Salone Orientamento Scuola Formazione Lavoro"
-          class="w-[clamp(150px,16vw,230px)] h-auto"
-        />
         <div
           class="flex flex-col items-center gap-1.5 text-center text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:items-start lg:text-left lg:text-5xl"
         >

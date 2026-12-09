@@ -4,6 +4,7 @@ import { getDoc, updateDoc, doc } from 'firebase/firestore'
 import { db } from '../src/firebase'
 import { validateLimits } from './lib/validateLimits.mjs'
 import { loadEditionJson } from './lib/loadEdition.mjs'
+import { resolveImagePrompt } from './lib/resolveImagePrompt.mjs'
 
 export default async (request, context) => {
   try {
@@ -61,6 +62,11 @@ export default async (request, context) => {
     console.log('posterUrl', posterUrl)
 
     const editionInput = { ...(editionJson.replicate_input || {}) }
+    const imagePrompt = resolveImagePrompt(editionJson, docDataJson.edition_image)
+    if (imagePrompt) {
+      editionInput.prompt = imagePrompt
+    }
+
     const replicateInput = {
       ...editionInput,
       image_input: [
