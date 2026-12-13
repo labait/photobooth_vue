@@ -44,13 +44,13 @@ const rotations = [-17, 6, 12]
         <div
           class="flex flex-col items-center gap-0 text-left text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:items-start lg:text-left lg:text-5xl"
         >
-          <span class="inline-block px-3 py-1 text-white">
+          <span class="inline-block px-0 py-01 text-white">
             Think_
           </span>
-          <span class="inline-block px-3 py-1 text-white">
+          <span class="inline-block px-0 py-0 text-white">
             Make*
           </span>
-          <span class="inline-block px-3 py-1 text-white">
+          <span class="inline-block px-0 py-0 text-white">
             <span class="text-[#FF7230]">Cheers.</span>
           </span>
         </div>
