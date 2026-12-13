@@ -42,7 +42,7 @@ const rotations = [-17, 6, 12]
           class="w-[clamp(240px,26vw,360px)] h-auto"
         />
         <div
-          class="flex flex-col items-center gap-0 text-center text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:items-start lg:text-left lg:text-5xl"
+          class="flex flex-col items-center gap-0 text-left text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:items-start lg:text-left lg:text-5xl"
         >
           <span class="inline-block px-3 py-1 text-white">
             Think_
