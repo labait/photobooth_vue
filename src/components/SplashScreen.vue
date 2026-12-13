@@ -45,10 +45,13 @@ const rotations = [-17, 6, 12]
           class="flex flex-col items-center gap-1.5 text-center text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:items-start lg:text-left lg:text-5xl"
         >
           <span class="inline-block rounded-lg bg-[#201c28] px-3 py-1 text-white">
-            La tua <span class="text-[#FF7230]">passione</span>.
+            Think_
           </span>
           <span class="inline-block rounded-lg bg-[#201c28] px-3 py-1 text-white">
-            Un <span class="text-[#FF7230]">capolavoro</span>.
+            Make*
+          </span>
+          <span class="inline-block rounded-lg bg-[#201c28] px-3 py-1 text-white">
+            <span class="text-[#FF7230]">Cheers.</span>.
           </span>
         </div>
         <div class="flex flex-wrap items-center justify-center gap-5 lg:justify-start">
