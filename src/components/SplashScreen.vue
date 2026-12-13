@@ -50,8 +50,8 @@ const rotations = [-17, 6, 12]
           <span class="inline-block rounded-lg bg-[#201c28] px-3 py-1 text-white">
             Make*
           </span>
-          <span class="inline-block rounded-lg bg-[#201c28] px-3 py-1 text-white">
-            <span class="text-[#FF7230]">Cheers.</span>.
+          <span class="inline-block bg-[#201c28] px-3 py-1 text-white">
+            <span class="text-[#FF7230]">Cheers.</span>
           </span>
         </div>
         <div class="flex flex-wrap items-center justify-center gap-5 lg:justify-start">
